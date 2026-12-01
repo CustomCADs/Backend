@@ -28,6 +28,7 @@
     </Folder>
 
     <!-- Modules -->
+	<Folder Name="/src/Modules/" />
     <Folder Name="/src/Modules/Accounts/">
         <Project DisplayName="Domain" Path="src/Modules/Accounts/Domain/Modules.Accounts.Domain.csproj" />
         <Project DisplayName="Persistence" Path="src/Modules/Accounts/Persistence/Modules.Accounts.Persistence.csproj" />
@@ -105,6 +106,7 @@
 	</Folder>
 
 	<!-- Unit Tests -->
+	<Folder Name="/tests/UnitTests/" />
 	<Folder Name="/tests/UnitTests/Accounts/">
 		<Project DisplayName="Data" Path="tests/UnitTests/Accounts/Data/UnitTests.Accounts.Data.csproj" />
 		<Project DisplayName="Domain" Path="tests/UnitTests/Accounts/Domain/UnitTests.Accounts.Domain.csproj" />
@@ -175,6 +177,8 @@
 		<File Path="Dockerrun.aws.json" />
 	</Folder>
 
+	<Folder Name="/.deploy/platform/" />
+	<Folder Name="/.deploy/platform/hooks/" />
 	<Folder Name="/.deploy/platform/hooks/postdeploy/">
 		<File Path=".platform/hooks/postdeploy/migrations.sh" />
 	</Folder>
@@ -200,5 +204,20 @@
 		<File Path="update-database.sh" />
 		<File Path="identity.sh" />
 	</Folder>
+
+    <!-- API SDKs -->
+    <Folder Name="/sdk/">
+        <File Path="sdk/js/react/package.json" />
+        <File Path="sdk/js/react/tsconfig.json" />
+        <File Path="sdk/js/react/vite.config.json" />
+        <File Path="sdk/js/react/src/index.ts" />
+    </Folder>
+
+    <!-- MCP Server -->
+    <Folder Name="/mcp/">
+        <File Path="mcp/package.json" />
+        <File Path="mcp/tsconfig.json" />
+        <File Path="mcp/src/index.ts" />
+    </Folder>
 
 </Solution>

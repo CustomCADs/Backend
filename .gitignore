@@ -382,7 +382,8 @@ FodyWeavers.xsd
 *.pub
 
 # SDK
-sdk/**/dist
+dist
+.env
 
 # IDEs
 .idea
