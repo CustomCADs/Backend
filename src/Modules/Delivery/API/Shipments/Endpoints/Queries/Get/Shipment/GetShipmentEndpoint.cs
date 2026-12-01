@@ -1,10 +1,9 @@
 ﻿using CustomCADs.Modules.Delivery.Application.Shipments.Queries.Internal.GetShipment;
-using CustomCADs.Shared.Domain.Querying;
 
 namespace CustomCADs.Modules.Delivery.API.Shipments.Endpoints.Queries.Get.Shipment;
 
 public class GetShipmentEndpoint(IRequestSender sender)
-	: Endpoint<GetShipmentRequest, Result<GetShipmentResponse>, GetShipmentMapper>
+	: Endpoint<GetShipmentRequest, GetShipmentResponse, GetShipmentMapper>
 {
 	public override void Configure()
 	{
