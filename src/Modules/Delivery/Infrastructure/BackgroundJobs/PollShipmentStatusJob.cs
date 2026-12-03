@@ -9,7 +9,7 @@ namespace CustomCADs.Modules.Delivery.Infrastructure.BackgroundJobs;
 
 public class PollShipmentStatusJob(IShipmentReads reads, IUnitOfWork uow, IDeliveryService delivery) : IJob
 {
-	public const int IntervalHours = 24;
+	public const int IntervalHours = 1;
 
 	public async Task Execute(IJobExecutionContext context)
 	{

@@ -1,0 +1,31 @@
+{
+	"name": "@customcads/mcp",
+	"version": "1.0.0",
+	"description": "MCP Server for CustomCADs",
+	"keywords": [
+		"mcp",
+		"ai",
+		"customcads"
+	],
+	"type": "module",
+	"main": "dist/index.js",
+	"scripts": {
+		"build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
+		"inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+		"test": "vitest run",
+		"format": "prettier --write ."
+	},
+	"dependencies": {
+		"@customcads/react-sdk": "file:../sdk/js/react",
+		"@modelcontextprotocol/sdk": "^1.32.2",
+		"dotenv": "^18.0.10",
+		"vitest": "^5.1.2",
+		"zod": "^4.6.7"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.11",
+		"prettier": "^3.8.3",
+		"tsc-alias": "^1.8.16",
+		"typescript": "^5.9.3"
+	}
+}
